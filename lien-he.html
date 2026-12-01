@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AN NHA — Đặt lịch Khám &amp; Liên hệ</title>
+  <meta name="description" content="Đặt lịch khám trực tuyến tại Nha khoa AN NHA — Cơ sở Quận 1 TP.HCM &amp; Cơ sở Biên Hòa Đồng Nai. Xác nhận lịch trong 15 phút, miễn phí CT 3D.">
+  <meta property="og:title" content="AN NHA — Đặt lịch Khám &amp; Liên hệ">
+  <meta property="og:description" content="Chọn dịch vụ, cơ sở, khung giờ ưu tiên và xem bản đồ chỉ đường 2D chi tiết đến phòng khám Nha khoa AN NHA.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.svg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="./assets/config/tailwind.config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-surface">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Top Navigation Bar & Mobile Drawer Mount -->
+    <div id="site-header-mount"></div>
+
+    <main class="flex-1">
+
+      <!-- 1. Clean Page Header with Right Value Summary -->
+      <section class="border-b border-light-outline-variant bg-surface-mint py-10 lg:py-12">
+        <div class="mx-auto max-w-7xl px-gutter-lg lg:px-page-margin">
+          <nav aria-label="Breadcrumb" class="mb-4 flex items-center gap-2 font-body text-body-sm text-light-on-surface-variant">
+            <a href="./index.html" class="hover:text-light-primary transition-colors duration-state-change">Trang chủ</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-light-primary font-medium">Đặt lịch &amp; Liên hệ</span>
+          </nav>
+
+          <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
+            <div class="lg:col-span-7 flex flex-col gap-3">
+              <h1 class="font-display text-display-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+                Đặt lịch Hẹn Nhanh — Không Chờ Đợi
+              </h1>
+              <p class="max-w-2xl font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Đặt lịch trước giúp bạn được ưu tiên khung giờ khám riêng với bác sĩ chuyên khoa và miễn phí chụp phim CT 3D lần đầu.
+              </p>
+            </div>
+
+            <div class="lg:col-span-5 grid grid-cols-1 gap-3 sm:grid-cols-3 lg:grid-cols-3">
+              <div class="flex flex-col gap-2 rounded-xl border border-light-outline-variant bg-surface-card p-4 shadow-sm">
+                <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-champagne-gold-soft text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">schedule</span>
+                </span>
+                <p class="font-headline text-label-lg text-light-on-surface leading-snug">Xác nhận 15 phút</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Liên hệ qua Zalo hoặc điện thoại</p>
+              </div>
+
+              <div class="flex flex-col gap-2 rounded-xl border border-light-outline-variant bg-surface-card p-4 shadow-sm">
+                <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-champagne-gold-soft text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_in_ar</span>
+                </span>
+                <p class="font-headline text-label-lg text-light-on-surface leading-snug">Miễn phí CT 3D</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Chụp phim &amp; tư vấn bác sĩ 1:1</p>
+              </div>
+
+              <div class="flex flex-col gap-2 rounded-xl border border-light-outline-variant bg-surface-card p-4 shadow-sm">
+                <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-champagne-gold-soft text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_available</span>
+                </span>
+                <p class="font-headline text-label-lg text-light-on-surface leading-snug">Đổi lịch miễn phí</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Linh hoạt dời hẹn trước 2 tiếng</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Two-Column Interactive Booking Workspace -->
+      <section class="py-section-md lg:py-section-lg bg-light-surface">
+        <div class="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-gutter-lg lg:grid-cols-12 lg:px-page-margin items-start">
+
+          <!-- Left Column (60% width): Main Booking Card -->
+          <div id="form-dat-lich" class="scroll-mt-24 lg:col-span-7 rounded-xl border border-light-outline-variant bg-surface-card p-6 lg:p-8 ambient-shadow">
+            <form id="full-booking-form" novalidate class="flex flex-col gap-8">
+
+              <!-- Step 1: Select Service -->
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center gap-2.5">
+                  <span class="inline-flex h-7 w-7 items-center justify-center rounded-full border border-champagne-gold bg-champagne-gold-soft font-headline text-label-md text-light-primary tabular-nums">1</span>
+                  <h2 class="font-headline text-title-lg text-light-on-surface">Chọn dịch vụ cần tư vấn</h2>
+                </div>
+
+                <div class="flex flex-wrap gap-2.5" role="group" aria-label="Chọn dịch vụ">
+                  <button type="button" data-service="Khám tổng quát &amp; Cạo vôi" class="service-pill rounded-full bg-light-primary px-4 py-2 font-label text-label-md text-light-on-primary transition-colors duration-state-change">Khám tổng quát &amp; Cạo vôi</button>
+                  <button type="button" data-service="Niềng răng" class="service-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant transition-colors duration-state-change hover:border-light-primary">Niềng răng</button>
+                  <button type="button" data-service="Bọc răng sứ" class="service-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant transition-colors duration-state-change hover:border-light-primary">Bọc răng sứ</button>
+                  <button type="button" data-service="Trồng Implant" class="service-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant transition-colors duration-state-change hover:border-light-primary">Trồng Implant</button>
+                  <button type="button" data-service="Đau răng / Khẩn cấp" class="service-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant transition-colors duration-state-change hover:border-light-primary">Đau răng / Khẩn cấp</button>
+                </div>
+              </div>
+
+              <!-- Step 2: Branch & Time -->
+              <div class="flex flex-col gap-4 border-t border-light-outline-variant pt-6">
+                <div class="flex items-center gap-2.5">
+                  <span class="inline-flex h-7 w-7 items-center justify-center rounded-full border border-champagne-gold bg-champagne-gold-soft font-headline text-label-md text-light-primary tabular-nums">2</span>
+                  <h2 class="font-headline text-title-lg text-light-on-surface">Chọn cơ sở &amp; Thời gian</h2>
+                </div>
+
+                <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-light-on-surface">Cơ sở phòng khám</span>
+                    <select id="branch-select" class="w-full rounded-md border border-light-outline-variant bg-surface-card px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+                      <option value="q1">Cơ sở 1 — Quận 1, TP.HCM</option>
+                      <option value="bh">Cơ sở 2 — Biên Hòa, Đồng Nai</option>
+                    </select>
+                  </label>
+
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-light-on-surface">Ngày khám mong muốn</span>
+                    <input type="date" id="booking-date" value="2026-12-02" class="w-full rounded-md border border-light-outline-variant bg-surface-card px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+                  </label>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                  <span class="font-label text-label-md text-light-on-surface">Khung giờ ưu tiên</span>
+                  <div class="flex flex-wrap gap-2.5" role="group" aria-label="Chọn khung giờ">
+                    <button type="button" class="time-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant tabular-nums transition-colors duration-state-change hover:border-light-primary">08:30</button>
+                    <button type="button" class="time-pill rounded-full bg-light-primary px-4 py-2 font-label text-label-md text-light-on-primary tabular-nums transition-colors duration-state-change">10:00</button>
+                    <button type="button" class="time-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant tabular-nums transition-colors duration-state-change hover:border-light-primary">14:00</button>
+                    <button type="button" class="time-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant tabular-nums transition-colors duration-state-change hover:border-light-primary">16:30</button>
+                    <button type="button" class="time-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant tabular-nums transition-colors duration-state-change hover:border-light-primary">18:30</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 3: Contact Info -->
+              <div class="flex flex-col gap-4 border-t border-light-outline-variant pt-6">
+                <div class="flex items-center gap-2.5">
+                  <span class="inline-flex h-7 w-7 items-center justify-center rounded-full border border-champagne-gold bg-champagne-gold-soft font-headline text-label-md text-light-primary tabular-nums">3</span>
+                  <h2 class="font-headline text-title-lg text-light-on-surface">Thông tin liên hệ của bạn</h2>
+                </div>
+
+                <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-light-on-surface">Họ và tên</span>
+                    <input id="booking-full-name" type="text" required placeholder="Nguyễn Minh Anh" class="w-full rounded-md border border-light-outline-variant bg-surface-card px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+                  </label>
+
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-light-on-surface">Số điện thoại / Zalo</span>
+                    <input id="booking-phone" type="tel" required inputmode="numeric" placeholder="0909 123 456" class="w-full rounded-md border border-light-outline-variant bg-surface-card px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+                  </label>
+                </div>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface">Ghi chú tình trạng răng (tùy chọn)</span>
+                  <textarea rows="3" placeholder="Ví dụ: Em muốn kiểm tra răng khôn mọc lệch hoặc tư vấn niềng răng trong suốt..." class="w-full rounded-md border border-light-outline-variant bg-surface-card px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none"></textarea>
+                </label>
+              </div>
+
+              <!-- Submit -->
+              <div class="flex flex-col items-center gap-3 pt-2">
+                <button type="submit" class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-light-secondary px-7 py-4 font-label text-label-lg text-light-on-primary shadow-sm transition-colors duration-state-change hover:bg-light-primary">
+                  <span>Hoàn tất Đặt lịch Hẹn</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+                </button>
+                <p id="confirm-error" role="alert" class="hidden w-full rounded-lg border border-red-200 bg-red-50 px-4 py-2.5 text-center font-body text-body-sm text-red-700"></p>
+                <p id="confirm-msg" role="status" class="hidden w-full rounded-lg border border-success/30 bg-surface-mint px-4 py-3 text-center font-body text-body-sm text-success"></p>
+                <p class="text-center font-body text-body-sm text-light-on-surface-variant">
+                  Trợ lý bác sĩ sẽ xác nhận lịch qua Zalo/Điện thoại trong vòng 15 phút.
+                </p>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right Column (40% width): Quick Contact & Clinic Info -->
+          <div class="lg:col-span-5 flex flex-col gap-6">
+
+            <!-- Urgent Support Card -->
+            <div id="ho-tro-khan" class="scroll-mt-24 flex flex-col gap-5 rounded-xl bg-light-primary p-6 text-light-on-primary ambient-shadow">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-sm text-champagne-gold-soft">Hỗ trợ nhanh 24/7</span>
+                <h2 class="font-headline text-headline-sm text-balance">
+                  Cần tư vấn gấp hoặc gửi ảnh răng để bác sĩ xem trước?
+                </h2>
+              </div>
+              <div class="flex flex-col gap-3 sm:flex-row">
+                <a href="#form-dat-lich" class="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-champagne-gold bg-champagne-gold-soft px-4 py-2.5 font-label text-label-md text-light-on-surface transition-colors duration-state-change hover:bg-surface-card">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble</span>
+                  <span>Chat Zalo ngay</span>
+                </a>
+                <a href="tel:0909123456" class="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-light-on-primary/30 bg-light-on-primary/10 px-4 py-2.5 font-label text-label-md text-light-on-primary tabular-nums transition-colors duration-state-change hover:bg-light-on-primary/20">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>0909 123 456</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Clinic Locations Card -->
+            <div id="co-so" class="scroll-mt-24 flex flex-col gap-5 rounded-xl border border-light-outline-variant bg-surface-card p-6 ambient-shadow">
+              <h2 class="font-headline text-title-lg text-light-on-surface">Hệ thống Phòng khám AN NHA</h2>
+              <div id="contact-clinics-list" class="flex flex-col gap-4"></div>
+            </div>
+
+            <!-- Interactive Map & Directions Card -->
+            <div class="overflow-hidden rounded-xl border border-light-outline-variant bg-surface-card ambient-shadow">
+              <div class="flex flex-col items-start gap-3 border-b border-light-outline-variant px-5 py-3.5 bg-surface-card sm:flex-row sm:items-center sm:justify-between lg:flex-col lg:items-start xl:flex-row xl:items-center xl:justify-between">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">map</span>
+                  <span class="font-headline text-label-lg text-light-on-surface whitespace-nowrap">Bản đồ chỉ đường</span>
+                </div>
+                <div class="grid w-full grid-cols-2 items-center gap-1.5 rounded-full bg-surface-mint p-1 sm:flex sm:w-auto lg:grid lg:w-full xl:flex xl:w-auto" role="tablist" aria-label="Chọn chi nhánh trên bản đồ">
+                  <button type="button" data-map-branch="q1" class="map-tab whitespace-nowrap rounded-full bg-light-primary px-3 py-1 text-center font-label text-label-sm text-light-on-primary transition-colors duration-state-change">Quận 1</button>
+                  <button type="button" data-map-branch="bh" class="map-tab whitespace-nowrap rounded-full px-3 py-1 text-center font-label text-label-sm text-light-on-surface-variant transition-colors duration-state-change hover:text-light-primary">Biên Hòa</button>
+                </div>
+              </div>
+
+              <!-- 2D Cartographic Map Canvas -->
+              <div class="relative h-64 bg-surface-mint overflow-hidden">
+                <img id="map-bg-img" src="" alt="Bản đồ 2D chỉ đường đến cơ sở AN NHA" referrerpolicy="no-referrer" class="h-full w-full object-cover object-center transition-opacity duration-state-change">
+
+                <span id="map-street-main" class="pointer-events-none absolute left-4 top-24 rounded bg-surface-card/95 px-2.5 py-1 font-label text-label-sm text-light-on-surface-variant shadow-sm"></span>
+                <span id="map-landmark" class="pointer-events-none absolute right-4 bottom-4 rounded bg-surface-card/95 px-2.5 py-1 font-label text-label-sm text-light-primary shadow-sm"></span>
+
+                <div class="absolute left-1/2 top-8 -translate-x-1/2 flex flex-col items-center">
+                  <div class="flex items-center gap-2 rounded-full border border-champagne-gold bg-light-primary px-3.5 py-1.5 text-light-on-primary shadow-md">
+                    <span class="material-symbols-outlined text-title-md text-champagne-gold-soft" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">location_on</span>
+                    <span id="map-pin-title" class="font-headline text-label-md whitespace-nowrap"></span>
+                  </div>
+                  <div class="h-3 w-0.5 bg-light-primary"></div>
+                  <div class="h-2.5 w-2.5 rounded-full border-2 border-surface-card bg-brand-teal shadow"></div>
+                </div>
+              </div>
+
+              <!-- Directions Footer -->
+              <div class="flex flex-col gap-3 border-t border-light-outline-variant px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span id="map-label" class="font-headline text-label-md text-light-on-surface"></span>
+                  <span id="map-transit" class="font-body text-body-sm text-light-on-surface-variant"></span>
+                </div>
+                <a id="map-external-link" href="https://maps.google.com/?q=45+Le+Thanh+Ton+Quan+1+TPHCM" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center gap-1.5 rounded-full bg-light-secondary px-4 py-2 font-label text-label-sm text-light-on-primary hover:bg-light-primary transition-colors duration-state-change">
+                  <span>Mở Google Maps</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Pre-Visit Preparation Tips -->
+      <section class="border-t border-light-outline-variant bg-surface-mint py-12">
+        <div class="mx-auto max-w-7xl px-gutter-lg lg:px-page-margin">
+          <h2 class="mb-6 font-headline text-headline-sm text-light-on-surface">Lưu ý nhỏ trước khi đến khám</h2>
+          <div class="grid grid-cols-1 gap-5 md:grid-cols-3">
+            <article class="flex items-start gap-4 rounded-xl border border-light-outline-variant bg-surface-card p-5">
+              <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-surface-mint text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">radiology</span>
+              </div>
+              <div>
+                <h3 class="font-headline text-title-md text-light-on-surface">Đem theo phim chụp cũ nếu có</h3>
+                <p class="mt-1 font-body text-body-sm text-light-on-surface-variant">Giúp bác sĩ đối chiếu tiến trình răng và hạn chế phải chụp lại không cần thiết.</p>
+              </div>
+            </article>
+
+            <article class="flex items-start gap-4 rounded-xl border border-light-outline-variant bg-surface-card p-5">
+              <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-champagne-gold-soft text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">medical_information</span>
+              </div>
+              <div>
+                <h3 class="font-headline text-title-md text-light-on-surface">Thông báo tiền sử dị ứng / bệnh nền</h3>
+                <p class="mt-1 font-body text-body-sm text-light-on-surface-variant">Chia sẻ với bác sĩ nếu bạn có dị ứng thuốc tê hoặc đang điều trị bệnh lý nội khoa.</p>
+              </div>
+            </article>
+
+            <article class="flex items-start gap-4 rounded-xl border border-light-outline-variant bg-surface-card p-5">
+              <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-surface-mint text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">update</span>
+              </div>
+              <div>
+                <h3 class="font-headline text-title-md text-light-on-surface">Đổi lịch miễn phí trước 2 tiếng</h3>
+                <p class="mt-1 font-body text-body-sm text-light-on-surface-variant">Linh hoạt dời lịch hẹn qua Zalo hoặc Hotline mà không phát sinh bất kỳ khoản phí nào.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer Mount -->
+    <div id="site-footer-mount"></div>
+  </div>
+
+  <!-- Data & Modular Vanilla JS -->
+  <script defer src="./assets/data/media.js"></script>
+  <script defer src="./assets/data/clinics.js"></script>
+  <script defer src="./assets/data/navigation.js"></script>
+  <script defer src="./assets/js/modules/headerMenu.js"></script>
+  <script defer src="./assets/js/components/layout.js"></script>
+  <script defer src="./assets/js/modules/bookingForm.js"></script>
+  <script defer src="./assets/js/pages/contact.js"></script>
+</body>
+</html>

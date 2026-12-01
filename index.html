@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AN NHA — Nha khoa An Nha • Chăm sóc nụ cười hiện đại</title>
+  <meta name="description" content="Hệ thống Nha khoa An Nha — Chăm sóc nụ cười hiện đại, chuẩn y khoa, minh bạch chi phí và đặt lịch trực tuyến tại Quận 1 và Biên Hòa.">
+  <meta property="og:title" content="AN NHA — Nha khoa An Nha • Chăm sóc nụ cười hiện đại">
+  <meta property="og:description" content="Trải nghiệm điều trị nhẹ nhàng không đau với công nghệ chẩn đoán kỹ thuật số 3D iTero và phác đồ minh bạch ngay từ buổi thăm khám đầu tiên tại AN NHA.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.svg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="./assets/config/tailwind.config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-surface">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Top Navigation Bar & Mobile Drawer Mount -->
+    <div id="site-header-mount"></div>
+
+    <main class="flex-1">
+
+      <!-- 1. Asymmetric Hero Section -->
+      <section id="trang-chu" class="relative overflow-hidden bg-light-surface py-12 lg:py-20">
+        <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-gutter-lg lg:grid-cols-12 lg:gap-12 lg:px-page-margin">
+          <!-- Left Column -->
+          <div class="flex flex-col items-start gap-6 lg:col-span-6">
+            <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-2 rounded-full border border-champagne-gold bg-surface-card px-4 py-1.5 text-light-primary">
+              <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">verified</span>
+              <span class="font-label text-label-md">Chuẩn y khoa hiện đại • Bảo hành rõ ràng</span>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              Nụ cười tự nhiên, an tâm từ những chi tiết nhỏ nhất.
+            </h1>
+
+            <p class="max-w-xl font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Trải nghiệm điều trị nhẹ nhàng không đau với công nghệ chẩn đoán kỹ thuật số 3D iTero và phác đồ minh bạch ngay từ buổi thăm khám đầu tiên tại AN NHA.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a href="#dat-lich" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-secondary px-6 py-3 text-light-on-primary shadow-sm transition-colors duration-state-change hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="font-label text-label-lg">Đặt lịch khám miễn phí</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="./bang-gia.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-surface-card px-6 py-3 text-light-primary transition-colors duration-state-change hover:bg-surface-mint focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="font-label text-label-lg">Xem bảng giá</span>
+              </a>
+            </div>
+
+            <!-- 3 Compact Trust Metrics -->
+            <div class="mt-4 grid w-full grid-cols-3 gap-4 border-t border-light-outline-variant pt-6">
+              <div class="flex flex-col gap-1">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums">10+</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Năm kinh nghiệm</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums">5.000+</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Khách hàng</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums">100%</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Vô trùng 1 chiều</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Auto-Advancing 2-Branch Clinic Facade Slider + Floating Slogans -->
+          <div class="relative lg:col-span-6">
+            <div id="hero-slider-card" class="overflow-hidden rounded-xl border border-light-outline-variant bg-surface-card ambient-shadow-lg">
+              <div class="relative h-[340px] sm:h-[380px] lg:h-[440px] w-full overflow-hidden bg-surface-mint">
+                <img id="hero-slide-img" src="" alt="Mặt tiền phòng khám nha khoa AN NHA" referrerpolicy="no-referrer" class="h-full w-full object-cover transition-opacity duration-300">
+
+                <!-- Floating Card 1: Clinical Standard Slogan -->
+                <div class="ambient-shadow absolute left-4 top-4 sm:left-6 sm:top-6 flex items-center gap-3 rounded-lg border border-light-outline-variant bg-surface-card/95 px-3.5 py-2.5 sm:px-4 sm:py-3 backdrop-blur-sm">
+                  <div class="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-champagne-gold-soft text-light-primary">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span class="font-headline text-title-md text-light-on-surface">Không gian chuẩn y khoa</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant">Riêng tư, thư giãn &amp; vô trùng</span>
+                  </div>
+                </div>
+
+                <!-- Floating Card 2: Free 3D Consultation Slogan -->
+                <div class="ambient-shadow absolute bottom-4 right-4 sm:bottom-6 sm:right-6 flex items-center gap-3 rounded-lg border border-champagne-gold bg-surface-card/95 px-3.5 py-2.5 sm:px-4 sm:py-3 backdrop-blur-sm">
+                  <div class="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-surface-mint text-light-secondary">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">biotech</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span class="font-headline text-title-md text-light-primary">Thăm khám &amp; Chụp CT 3D</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant">Miễn phí tư vấn phác đồ 1:1</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Branch Slide Switcher Bar -->
+              <div class="flex flex-wrap items-center justify-between gap-3 border-t border-light-outline-variant bg-surface-card px-4 py-3.5 sm:px-5">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">apartment</span>
+                  <div class="flex flex-col min-w-0">
+                    <span id="hero-slide-title" class="font-headline text-label-lg text-light-on-surface truncate">Cơ sở 1 — Quận 1, TP.HCM</span>
+                    <span id="hero-slide-address" class="font-body text-body-sm text-light-on-surface-variant truncate">45 Lê Thánh Tôn, P. Bến Nghé</span>
+                  </div>
+                </div>
+                <div id="hero-slide-buttons" class="flex items-center gap-1.5 rounded-full bg-surface-mint p-1" role="tablist" aria-label="Xem ảnh 2 cơ sở AN NHA"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Quick 30-Second Needs Diagnostic Bar -->
+      <section aria-label="Chẩn đoán nhu cầu nhanh" class="border-y border-light-outline-variant bg-surface-mint py-10">
+        <div class="mx-auto max-w-7xl px-gutter-lg lg:px-page-margin">
+          <div class="flex flex-col gap-6 rounded-xl border border-light-outline-variant bg-surface-card p-6 lg:p-8 ambient-shadow">
+            <div class="flex flex-col gap-4">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-secondary">Chẩn đoán nhu cầu nhanh trong 30 giây</span>
+                <h2 class="font-headline text-headline-sm text-light-on-surface text-balance">Bạn đang quan tâm đến vấn đề nào?</h2>
+              </div>
+              <div id="diagnostic-chips" class="flex flex-wrap items-center gap-2.5" role="tablist" aria-label="Chọn nhu cầu nha khoa"></div>
+            </div>
+
+            <!-- Dynamic Preview Strip -->
+            <div class="grid grid-cols-1 items-center gap-6 rounded-lg border border-light-outline-variant bg-surface-mint p-5 md:grid-cols-12">
+              <div class="flex flex-col gap-4 md:col-span-9">
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Giải pháp gợi ý từ bác sĩ AN NHA</span>
+                  <p id="diag-treatment" class="font-headline text-title-lg text-light-primary leading-snug line-clamp-2"></p>
+                </div>
+                <div class="grid grid-cols-1 gap-4 border-t border-light-outline-variant/70 pt-3.5 sm:grid-cols-2">
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-label text-label-sm text-light-on-surface-variant">Thời gian dự kiến</span>
+                    <p id="diag-duration" class="font-headline text-title-md text-light-on-surface tabular-nums"></p>
+                  </div>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-label text-label-sm text-light-on-surface-variant">Chi phí tham khảo</span>
+                    <p id="diag-price" class="font-headline text-title-md text-light-secondary tabular-nums"></p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex md:col-span-3 md:justify-end">
+                <a href="#dat-lich" id="diag-cta" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-secondary px-5 py-2.5 font-label text-label-lg text-light-on-primary whitespace-nowrap transition-colors duration-state-change hover:bg-light-primary">
+                  <span>Tư vấn gói này</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Interactive Services Split-View (Master-Detail Section) -->
+      <section id="dich-vu" class="py-section-md lg:py-section-lg bg-light-surface">
+        <div class="mx-auto max-w-7xl px-gutter-lg lg:px-page-margin">
+          <div class="mb-10 max-w-2xl">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              Dịch vụ chuyên sâu
+            </h2>
+            <p class="mt-3 font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Chọn nhóm dịch vụ bên trái để xem chi tiết gói điều trị và chi phí dự kiến.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 gap-8 lg:grid-cols-12">
+            <!-- Left Column: Vertical Tabs -->
+            <div id="service-tabs-list" class="flex flex-col gap-3 lg:col-span-4" role="tablist" aria-label="Nhóm dịch vụ chuyên sâu"></div>
+
+            <!-- Right Column: Dynamic Detail Panel -->
+            <div class="lg:col-span-8">
+              <div class="flex flex-col gap-6 rounded-xl border border-light-outline-variant bg-surface-card p-6 lg:p-8 ambient-shadow">
+                <div class="grid grid-cols-1 gap-6 md:grid-cols-12 items-center">
+                  <div class="md:col-span-5 overflow-hidden rounded-lg bg-surface-mint">
+                    <img id="service-image" src="" alt="Dịch vụ nha khoa AN NHA" referrerpolicy="no-referrer" class="h-52 w-full object-cover">
+                  </div>
+                  <div class="flex flex-col gap-3 md:col-span-7">
+                    <span id="service-badge" class="inline-flex w-fit items-center rounded-full border border-champagne-gold bg-champagne-gold-soft px-3 py-1 font-label text-label-sm text-light-primary"></span>
+                    <h3 id="service-title" class="font-headline text-headline-sm text-light-on-surface text-balance"></h3>
+                    <p id="service-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty"></p>
+                  </div>
+                </div>
+
+                <!-- Sub-packages -->
+                <div id="service-packages" class="grid grid-cols-1 gap-4 border-t border-light-outline-variant pt-6 sm:grid-cols-2"></div>
+
+                <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
+                  <span class="font-body text-body-sm text-light-on-surface-variant">
+                    Đã bao gồm chụp phim X-quang Panorex &amp; tư vấn phác đồ 1:1
+                  </span>
+                  <a id="service-detail-link" href="./dich-vu.html" class="inline-flex items-center gap-2 rounded-full bg-light-secondary px-6 py-2.5 font-label text-label-lg text-light-on-primary transition-colors duration-state-change hover:bg-light-primary">
+                    <span>Xem chi tiết dịch vụ</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Bento Grid — Technology & Sterilization Standards -->
+      <section id="cong-nghe" class="bg-surface-mint py-section-md lg:py-section-lg border-y border-light-outline-variant">
+        <div class="mx-auto max-w-7xl px-gutter-lg lg:px-page-margin">
+          <div class="mb-10 max-w-2xl">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              Công nghệ &amp; Vô trùng
+            </h2>
+            <p class="mt-3 font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Đầu tư đồng bộ thiết bị chẩn đoán kỹ thuật số và quy trình kiểm soát nhiễm khuẩn khép kín, mang lại sự nhẹ nhàng và an toàn tuyệt đối.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 gap-6 md:grid-cols-12">
+            <!-- Large Card: iTero Element 3D -->
+            <article class="flex flex-col justify-between overflow-hidden rounded-xl border border-light-outline-variant bg-surface-card md:col-span-7 ambient-shadow">
+              <div class="p-6 lg:p-8 flex flex-col gap-3">
+                <span class="inline-flex w-fit items-center gap-1.5 rounded-full border border-champagne-gold bg-champagne-gold-soft px-3 py-1 font-label text-label-sm text-light-primary">
+                  Chẩn đoán kỹ thuật số
+                </span>
+                <h3 class="font-headline text-headline-md text-light-on-surface text-balance">
+                  Quét dấu răng 3D iTero Element
+                </h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-xl">
+                  Thay thế hoàn toàn lấy dấu cao su truyền thống gây khó chịu. Chỉ 60 giây quét quang học cho hình ảnh 3D sắc nét và mô phỏng trước nụ cười sau điều trị.
+                </p>
+              </div>
+              <div class="px-6 pb-6 lg:px-8 lg:pb-8">
+                <img id="tech-itero-img" src="" alt="Quét dấu răng 3D iTero Element tại AN NHA" referrerpolicy="no-referrer" class="h-64 w-full rounded-lg object-cover">
+              </div>
+            </article>
+
+            <!-- Right Column Stack -->
+            <div class="flex flex-col gap-6 md:col-span-5">
+              <!-- Medium Card: Sterilization -->
+              <article class="flex flex-col gap-4 rounded-xl border border-light-outline-variant bg-surface-card p-6 ambient-shadow">
+                <div class="flex items-start justify-between gap-4">
+                  <div class="flex flex-col gap-1.5">
+                    <h3 class="font-headline text-title-lg text-light-on-surface text-balance">
+                      Quy trình vô trùng 8 bước khép kín
+                    </h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                      Mỗi khách hàng sử dụng 01 bộ dụng cụ riêng biệt, hấp tiệt trùng Class B và đóng gói niêm phong chỉ thị màu.
+                    </p>
+                  </div>
+                </div>
+                <img id="tech-sterile-img" src="" alt="Phòng vô trùng dụng cụ nha khoa khép kín một chiều" referrerpolicy="no-referrer" class="h-44 w-full rounded-lg object-cover">
+              </article>
+
+              <!-- Two Smaller Cards -->
+              <div class="grid grid-cols-1 gap-6 sm:grid-cols-2">
+                <article class="flex flex-col gap-3 rounded-xl border border-light-outline-variant bg-surface-card p-5 ambient-shadow">
+                  <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-surface-mint text-light-primary">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">spa</span>
+                  </div>
+                  <h3 class="font-headline text-title-md text-light-on-surface text-balance">
+                    Phòng điều trị riêng tư
+                  </h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                    Cách âm êm ái, ánh sáng dịu nhẹ và tinh dầu thảo mộc giúp giảm lo âu.
+                  </p>
+                </article>
+
+                <article class="flex flex-col gap-3 rounded-xl border border-light-outline-variant bg-surface-card p-5 ambient-shadow">
+                  <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-champagne-gold-soft text-light-primary">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">qr_code_2</span>
+                  </div>
+                  <h3 class="font-headline text-title-md text-light-on-surface text-balance">
+                    Bảo hành điện tử
+                  </h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                    Tra cứu mã phôi sứ, trụ Implant và lịch tái khám minh bạch theo số điện thoại.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Real Results — Before & After Comparison Section -->
+      <section id="ket-qua" class="py-section-md lg:py-section-lg bg-light-surface">
+        <div class="mx-auto max-w-7xl px-gutter-lg lg:px-page-margin">
+          <div class="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+            <div class="max-w-2xl">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+                Kết quả điều trị thực tế
+              </h2>
+              <p class="mt-3 font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Kéo thanh trượt để quan sát sự thay đổi trước và sau khi điều trị tại AN NHA.
+              </p>
+            </div>
+            <div id="home-case-tabs" class="flex flex-wrap gap-2" role="tablist" aria-label="Chọn ca điều trị"></div>
+          </div>
+
+          <div class="grid grid-cols-1 items-center gap-8 rounded-xl border border-light-outline-variant bg-surface-card p-6 lg:grid-cols-12 lg:p-8 ambient-shadow">
+            <!-- Interactive Before / After Direct-Drag & Click-to-Reveal -->
+            <div class="lg:col-span-7">
+              <div id="home-ba-stage" class="ba-stage relative h-72 sm:h-80 w-full overflow-hidden rounded-lg bg-surface-mint select-none cursor-pointer touch-none">
+                <img id="ba-after-img" src="" alt="Hình ảnh nụ cười sau điều trị" referrerpolicy="no-referrer" class="pointer-events-none absolute inset-0 h-full w-full object-cover">
+                <div class="ba-layer pointer-events-none absolute inset-y-0 left-0 overflow-hidden transition-[width] duration-300 ease-out" style="width: 50%;">
+                  <img id="ba-before-img" src="" alt="Hình ảnh răng trước điều trị" referrerpolicy="no-referrer" class="ba-before-img h-full max-w-none object-cover" style="width: 680px;">
+                </div>
+                <div class="ba-divider absolute inset-y-0 -ml-4 w-8 cursor-ew-resize flex justify-center transition-[left] duration-300 ease-out" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="Kéo đường ngăn cách hoặc bấm vào một bên để xem toàn bộ ảnh trước và sau điều trị" style="left: 50%;">
+                  <div class="h-full w-0.5 bg-surface-card shadow-md"></div>
+                  <div class="absolute top-1/2 -translate-y-1/2 flex h-9 w-9 items-center justify-center rounded-full border border-champagne-gold bg-surface-card text-light-primary shadow-md">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">compare_arrows</span>
+                  </div>
+                </div>
+                <button type="button" class="ba-btn-before absolute left-3 top-3 z-10 rounded-full bg-light-on-surface/85 px-3 py-1 font-label text-label-sm text-light-on-primary transition-colors hover:bg-light-on-surface">
+                  Trước điều trị
+                </button>
+                <button type="button" class="ba-btn-after absolute right-3 top-3 z-10 rounded-full bg-light-primary/95 px-3 py-1 font-label text-label-sm text-light-on-primary transition-colors hover:bg-light-primary">
+                  Sau điều trị
+                </button>
+              </div>
+            </div>
+
+            <!-- Case Details -->
+            <div class="flex flex-col gap-5 lg:col-span-5">
+              <div class="flex flex-wrap items-center gap-2">
+                <span id="case-tag" class="rounded-full border border-champagne-gold bg-champagne-gold-soft px-3 py-1 font-label text-label-sm text-light-primary"></span>
+                <span id="case-duration" class="rounded-full bg-surface-mint px-3 py-1 font-label text-label-sm text-light-on-surface tabular-nums"></span>
+              </div>
+
+              <h3 id="case-title" class="font-headline text-headline-sm text-light-on-surface text-balance"></h3>
+
+              <p id="case-note" class="font-body text-body-md text-light-on-surface-variant text-pretty"></p>
+
+              <div class="flex items-center justify-between border-t border-light-outline-variant pt-4">
+                <div class="flex flex-col">
+                  <span id="case-patient" class="font-headline text-title-md text-light-on-surface"></span>
+                  <span id="case-doctor" class="font-body text-body-sm text-light-on-surface-variant"></span>
+                </div>
+                <a href="./bac-si.html#thu-vien-case" class="font-label text-label-lg text-light-secondary hover:text-light-primary transition-colors duration-state-change">
+                  Xem thư viện ca →
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Specialist Doctors Section -->
+      <section id="bac-si" class="bg-surface-mint py-section-md lg:py-section-lg border-y border-light-outline-variant">
+        <div class="mx-auto max-w-7xl px-gutter-lg lg:px-page-margin">
+          <div class="mb-10 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <div class="max-w-2xl">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+                Đội ngũ Bác sĩ chuyên khoa
+              </h2>
+              <p class="mt-3 font-body text-body-lg text-light-on-surface-variant text-pretty">
+                100% bác sĩ tốt nghiệp chính quy Răng Hàm Mặt, có chứng chỉ hành nghề chuyên sâu và trực tiếp điều trị xuyên suốt lộ trình.
+              </p>
+            </div>
+            <a href="./bac-si.html#doi-ngu-bac-si" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-light-primary px-6 py-3 font-label text-label-lg text-light-on-primary shadow-sm transition-colors duration-state-change hover:bg-light-secondary">
+              <span>Xem đội ngũ bác sĩ</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div id="home-doctors-grid" class="grid grid-cols-1 items-stretch gap-6 md:grid-cols-2 lg:grid-cols-4"></div>
+        </div>
+      </section>
+
+      <!-- 7. Featured Packages & Link to Full Pricing Page -->
+      <section id="bang-gia" class="py-section-md lg:py-section-lg bg-light-surface">
+        <div class="mx-auto max-w-7xl px-gutter-lg lg:px-page-margin">
+          <div class="mb-8 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <div class="max-w-2xl">
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-champagne-gold bg-champagne-gold-soft px-3.5 py-1 font-label text-label-sm text-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">payments</span>
+                <span>Niêm yết minh bạch • Không phát sinh</span>
+              </span>
+              <h2 class="mt-3 font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+                Gói điều trị nổi bật &amp; Chi phí tham khảo
+              </h2>
+              <p class="mt-2 font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Mọi phác đồ đều được báo giá trọn gói trước khi thực hiện. Xem bảng giá chi tiết từng hạng mục và công cụ ước tính trả góp tại trang Bảng giá.
+              </p>
+            </div>
+
+            <a href="./bang-gia.html#bang-gia-chi-tiet" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-light-primary px-6 py-3 font-label text-label-lg text-light-on-primary shadow-sm transition-colors duration-state-change hover:bg-light-secondary">
+              <span>Xem toàn bộ bảng giá</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- 3 Featured Packages -->
+          <div id="home-featured-packages" class="grid grid-cols-1 gap-6 md:grid-cols-3"></div>
+
+          <!-- Compact Bottom Bar Linking to Full Pricing & Installment Calculator -->
+          <div class="mt-6 flex flex-col items-start justify-between gap-4 rounded-xl border border-light-outline-variant bg-surface-mint px-6 py-4 sm:flex-row sm:items-center">
+            <div class="flex items-center gap-3">
+              <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-surface-card text-light-primary border border-light-outline-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">calculate</span>
+              </span>
+              <p class="font-body text-body-md text-light-on-surface">
+                Cần xem đầy đủ hơn 20 hạng mục dịch vụ tổng quát, niềng răng, răng sứ và ước tính trả góp hàng tháng?
+              </p>
+            </div>
+            <a href="./bang-gia.html" class="inline-flex shrink-0 items-center gap-1.5 font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors whitespace-nowrap">
+              <span>Mở trang Bảng giá đầy đủ</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Booking & Consultation Section -->
+      <section id="dat-lich" class="bg-surface-mint py-section-md lg:py-section-lg border-t border-light-outline-variant">
+        <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-gutter-lg lg:grid-cols-12 lg:px-page-margin">
+          <!-- Left: 3-Step Appointment Booking Form -->
+          <div class="rounded-xl border border-light-outline-variant bg-surface-card p-6 lg:p-8 lg:col-span-7 ambient-shadow">
+            <h2 class="font-headline text-headline-md text-light-on-surface text-balance">Đặt lịch khám &amp; Tư vấn 1:1</h2>
+            <p class="mt-2 font-body text-body-md text-light-on-surface-variant text-pretty">
+              Đặt hẹn trước giúp bạn được ưu tiên khung giờ riêng với bác sĩ chuyên khoa và miễn phí chụp phim CT 3D lần đầu.
+            </p>
+
+            <form id="booking-form" novalidate class="mt-6 flex flex-col gap-6">
+              <!-- Step 1: Select Service -->
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center gap-2.5">
+                  <span class="inline-flex h-7 w-7 items-center justify-center rounded-full border border-champagne-gold bg-champagne-gold-soft font-headline text-label-md text-light-primary tabular-nums">1</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface">Chọn dịch vụ cần tư vấn</h3>
+                </div>
+                <div class="flex flex-wrap gap-2.5" role="group" aria-label="Chọn dịch vụ">
+                  <button type="button" data-service="Khám tổng quát &amp; Cạo vôi" class="home-service-pill rounded-full bg-light-primary px-4 py-2 font-label text-label-md text-light-on-primary transition-colors duration-state-change">Khám tổng quát &amp; Cạo vôi</button>
+                  <button type="button" data-service="Niềng răng" class="home-service-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant transition-colors duration-state-change hover:border-light-primary">Niềng răng</button>
+                  <button type="button" data-service="Bọc răng sứ" class="home-service-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant transition-colors duration-state-change hover:border-light-primary">Bọc răng sứ</button>
+                  <button type="button" data-service="Trồng Implant" class="home-service-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant transition-colors duration-state-change hover:border-light-primary">Trồng Implant</button>
+                  <button type="button" data-service="Đau răng / Khẩn cấp" class="home-service-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant transition-colors duration-state-change hover:border-light-primary">Đau răng / Khẩn cấp</button>
+                </div>
+              </div>
+
+              <!-- Step 2: Branch & Time -->
+              <div class="flex flex-col gap-4 border-t border-light-outline-variant pt-6">
+                <div class="flex items-center gap-2.5">
+                  <span class="inline-flex h-7 w-7 items-center justify-center rounded-full border border-champagne-gold bg-champagne-gold-soft font-headline text-label-md text-light-primary tabular-nums">2</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface">Chọn cơ sở &amp; Thời gian</h3>
+                </div>
+
+                <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-light-on-surface">Cơ sở phòng khám</span>
+                    <select id="home-branch-select" class="w-full rounded-md border border-light-outline-variant bg-surface-card px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+                      <option value="q1">Cơ sở 1 — Quận 1, TP.HCM</option>
+                      <option value="bh">Cơ sở 2 — Biên Hòa, Đồng Nai</option>
+                    </select>
+                  </label>
+
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-light-on-surface">Ngày khám mong muốn</span>
+                    <input type="date" id="home-booking-date" value="2026-12-02" class="w-full rounded-md border border-light-outline-variant bg-surface-card px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+                  </label>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                  <span class="font-label text-label-md text-light-on-surface">Khung giờ ưu tiên</span>
+                  <div class="flex flex-wrap gap-2.5" role="group" aria-label="Chọn khung giờ">
+                    <button type="button" class="home-time-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant tabular-nums transition-colors duration-state-change hover:border-light-primary">08:30</button>
+                    <button type="button" class="home-time-pill rounded-full bg-light-primary px-4 py-2 font-label text-label-md text-light-on-primary tabular-nums transition-colors duration-state-change">10:00</button>
+                    <button type="button" class="home-time-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant tabular-nums transition-colors duration-state-change hover:border-light-primary">14:00</button>
+                    <button type="button" class="home-time-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant tabular-nums transition-colors duration-state-change hover:border-light-primary">16:30</button>
+                    <button type="button" class="home-time-pill rounded-full border border-light-outline-variant bg-surface-card px-4 py-2 font-label text-label-md text-light-on-surface-variant tabular-nums transition-colors duration-state-change hover:border-light-primary">18:30</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 3: Contact Info -->
+              <div class="flex flex-col gap-4 border-t border-light-outline-variant pt-6">
+                <div class="flex items-center gap-2.5">
+                  <span class="inline-flex h-7 w-7 items-center justify-center rounded-full border border-champagne-gold bg-champagne-gold-soft font-headline text-label-md text-light-primary tabular-nums">3</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface">Thông tin liên hệ của bạn</h3>
+                </div>
+
+                <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-light-on-surface">Họ và tên</span>
+                    <input id="home-booking-name" type="text" required placeholder="Nguyễn Minh Anh" class="w-full rounded-md border border-light-outline-variant bg-surface-card px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+                  </label>
+
+                  <label class="flex flex-col gap-1.5">
+                    <span class="font-label text-label-md text-light-on-surface">Số điện thoại / Zalo</span>
+                    <input id="home-booking-phone" type="tel" required inputmode="numeric" placeholder="0909 123 456" class="w-full rounded-md border border-light-outline-variant bg-surface-card px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+                  </label>
+                </div>
+
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-md text-light-on-surface">Ghi chú tình trạng răng (tùy chọn)</span>
+                  <textarea rows="3" placeholder="Ví dụ: Em muốn kiểm tra răng khôn mọc lệch hoặc tư vấn niềng răng trong suốt..." class="w-full rounded-md border border-light-outline-variant bg-surface-card px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none"></textarea>
+                </label>
+              </div>
+
+              <!-- Submit -->
+              <div class="flex flex-col items-center gap-3 pt-1">
+                <button type="submit" class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-light-secondary px-7 py-4 font-label text-label-lg text-light-on-primary shadow-sm transition-colors duration-state-change hover:bg-light-primary">
+                  <span>Hoàn tất Đặt lịch Hẹn</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+                </button>
+                <p id="booking-error" role="alert" class="hidden w-full rounded-lg border border-red-200 bg-red-50 px-4 py-2.5 text-center font-body text-body-sm text-red-700"></p>
+                <p id="booking-feedback" role="status" class="hidden w-full rounded-lg border border-success/30 bg-surface-mint px-4 py-3 text-center font-body text-body-sm text-success"></p>
+                <p class="text-center font-body text-body-sm text-light-on-surface-variant">
+                  Trợ lý bác sĩ sẽ xác nhận lịch qua Zalo/Điện thoại trong vòng 15 phút.
+                </p>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right: Clinic Info (2 Branches), Hours, Hotline & Mini Maps -->
+          <div id="lien-he" class="flex flex-col justify-between gap-5 rounded-xl bg-light-primary p-6 text-light-on-primary lg:col-span-5 lg:p-8 ambient-shadow">
+            <div class="flex flex-1 flex-col gap-5">
+              <div>
+                <span class="font-label text-label-sm text-champagne-gold-soft">Hệ thống 2 cơ sở AN NHA</span>
+                <h3 class="mt-1 font-headline text-headline-md">Thông tin liên hệ</h3>
+              </div>
+
+              <div id="home-clinics-list" class="flex flex-col gap-3.5 border-t border-light-on-primary/15 pt-5"></div>
+
+              <!-- Hours, Hotline & Email -->
+              <div class="grid grid-cols-1 gap-3.5 border-t border-light-on-primary/15 pt-4 sm:grid-cols-2 lg:grid-cols-1">
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-champagne-gold shrink-0" aria-hidden="true">schedule</span>
+                  <div>
+                    <p class="font-headline text-title-md">Giờ làm việc toàn hệ thống</p>
+                    <p id="home-clinic-hours" class="font-body text-body-sm opacity-90 tabular-nums"></p>
+                  </div>
+                </div>
+
+                <div class="flex items-center justify-between gap-3">
+                  <div class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-champagne-gold shrink-0" aria-hidden="true">call</span>
+                    <div>
+                      <p class="font-headline text-title-md">Hotline đặt lịch &amp; CSKH</p>
+                      <p id="home-clinic-hotline" class="font-body text-body-md font-semibold tabular-nums"></p>
+                    </div>
+                  </div>
+                  <a id="home-clinic-hotline-btn" href="tel:0909123456" class="shrink-0 rounded-full border border-light-on-primary/30 bg-light-on-primary/10 px-3.5 py-1.5 font-label text-label-sm text-light-on-primary hover:bg-light-on-primary/20 transition-colors duration-state-change">
+                    Gọi ngay
+                  </a>
+                </div>
+
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-champagne-gold shrink-0" aria-hidden="true">mail</span>
+                  <div>
+                    <p class="font-headline text-title-md">Email hỗ trợ hồ sơ</p>
+                    <p id="home-clinic-email" class="font-body text-body-sm opacity-90"></p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2-Column Branch Mini Maps -->
+              <div id="home-mini-maps" class="grid flex-1 grid-cols-1 gap-3 sm:grid-cols-2"></div>
+            </div>
+
+            <div class="flex items-center justify-between gap-4 rounded-lg bg-light-on-primary/10 p-4">
+              <div class="flex flex-col">
+                <span class="font-headline text-title-md">Zalo Official AN NHA</span>
+                <span class="font-body text-body-sm opacity-90">Gửi ảnh phim chụp để bác sĩ xem trước</span>
+              </div>
+              <a href="./lien-he.html#ho-tro-khan" class="shrink-0 rounded-full border border-champagne-gold bg-champagne-gold-soft px-4 py-2 font-label text-label-md text-light-on-surface hover:bg-surface-card transition-colors duration-state-change">
+                Nhắn Zalo
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer Mount -->
+    <div id="site-footer-mount"></div>
+  </div>
+
+  <!-- Data & Modular Vanilla JS -->
+  <script defer src="./assets/data/media.js"></script>
+  <script defer src="./assets/data/clinics.js"></script>
+  <script defer src="./assets/data/navigation.js"></script>
+  <script defer src="./assets/data/services.js"></script>
+  <script defer src="./assets/data/team.js"></script>
+  <script defer src="./assets/data/cases.js"></script>
+  <script defer src="./assets/js/modules/headerMenu.js"></script>
+  <script defer src="./assets/js/components/layout.js"></script>
+  <script defer src="./assets/js/modules/beforeAfter.js"></script>
+  <script defer src="./assets/js/modules/bookingForm.js"></script>
+  <script defer src="./assets/js/pages/home.js"></script>
+</body>
+</html>

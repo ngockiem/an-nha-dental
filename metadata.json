@@ -1,0 +1,6 @@
+{
+  "name": "AN NHA Dental Studio",
+  "description": "Hệ thống website Nha khoa An Nha — Chăm sóc nụ cười hiện đại, chuẩn y khoa, minh bạch chi phí và đặt lịch trực tuyến.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

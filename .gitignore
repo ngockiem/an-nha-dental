@@ -1,0 +1,22 @@
+# Dependencies & Build outputs
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+.cache/
+
+# Raw uploaded source attachments (production uses optimized WebP assets in images/)
+public/assets/aistudio/
+.aistudio/
+
+# Environment variables
+.env*
+!.env.example
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
