@@ -29,7 +29,7 @@ jobs:
       - name: Install dependencies
         run: |
           if [ -f package-lock.json ]; then
-            npm ci
+            npm ci --no-audit --no-fund
           else
             npm install --no-audit --no-fund
           fi
@@ -40,7 +40,10 @@ jobs:
           enablement: true
 
       - name: Build with Next.js (Static Export)
-        run: GITHUB_PAGES=true npm run build
+        env:
+          GITHUB_PAGES: "true"
+          NODE_ENV: "production"
+        run: npm run build
 
       - name: Ensure CNAME and .nojekyll in out/
         run: |

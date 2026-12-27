@@ -1,10 +1,13 @@
 # Dependencies & Build outputs
 node_modules/
+.next/
+out/
 dist/
 build/
 coverage/
 .vite/
 .cache/
+tsconfig.tsbuildinfo
 
 # Raw uploaded source attachments (production uses optimized WebP assets in images/)
 public/assets/aistudio/
